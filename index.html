@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>تطبيق مهامي</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">✓</div>
+      <div>
+        <h1>تطبيق مهامي</h1>
+        <p>مهام + ملاحظات، تُحفظ تلقائياً على جهازك</p>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="themeBtn" class="btn ghost" type="button">الوضع</button>
+      <button id="clearBtn" class="btn danger" type="button">مسح الكل</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>أضف مهمة</h2>
+
+      <form id="taskForm" class="row">
+        <input id="taskInput" class="input" type="text" placeholder="مثال: نشر الصفحة على GitHub Pages" autocomplete="off" />
+        <select id="priority" class="input">
+          <option value="low">منخفضة</option>
+          <option value="med" selected>متوسطة</option>
+          <option value="high">عالية</option>
+        </select>
+        <button class="btn" type="submit">إضافة</button>
+      </form>
+
+      <div class="row">
+        <input id="search" class="input" type="text" placeholder="بحث..." autocomplete="off" />
+        <select id="filter" class="input">
+          <option value="all" selected>الكل</option>
+          <option value="open">غير منجزة</option>
+          <option value="done">منجزة</option>
+        </select>
+      </div>
+
+      <ul id="list" class="list" aria-live="polite"></ul>
+      <div class="footer">
+        <span id="stats"></span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>ملاحظة سريعة</h2>
+      <textarea id="note" class="textarea" rows="10" placeholder="اكتب أي شيء… يتم الحفظ تلقائياً"></textarea>
+
+      <div class="tip">
+        تلميح: ضع صورك داخل <code>assets</code> واستعملها هكذا:
+        <code>&lt;img src="assets/your-image.png"&gt;</code>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
